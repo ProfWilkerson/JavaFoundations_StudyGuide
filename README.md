@@ -67,7 +67,7 @@ Use the sidebar to get started with Part 1.
 
 ### Disclaimer
 
-This study guide is an independent educational resource created by Amanda Wilkerson for Ivy Tech Community College students. It is not affiliated with, endorsed by, or sponsored by Oracle Corporation.
+This study guide is an independent educational resource created by Amanda Wilkerson for students. It is not affiliated with, endorsed by, or sponsored by Oracle Corporation.
 
 Oracle and Java are registered trademarks of Oracle and/or its affiliates. Other names may be trademarks of their respective owners.
 
