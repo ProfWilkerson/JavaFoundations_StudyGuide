@@ -62,3 +62,17 @@ Oracle does not publish weights for these areas, so every topic is fair game.
 ---
 
 Use the sidebar to get started with Part 1.
+
+---
+
+### Disclaimer
+
+This study guide is an independent educational resource created by Amanda Wilkerson for Ivy Tech Community College students. It is not affiliated with, endorsed by, or sponsored by Oracle Corporation.
+
+Oracle and Java are registered trademarks of Oracle and/or its affiliates. Other names may be trademarks of their respective owners.
+
+All practice questions are original and written for study purposes. They are not taken from the actual 1Z0-811 exam.
+
+This guide is provided "as is," without warranty of any kind. It may contain errors, and exam details may change. Using this guide does not guarantee a passing score. Always confirm current exam information with Oracle.
+
+© 2026 Amanda Wilkerson. Licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
